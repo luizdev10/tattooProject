@@ -45,7 +45,6 @@ function Sobre() {
                             width="327"
                             height="443"
                         />
-                        <figcaption>Pedro, em uma convenção de tatuagem.</figcaption>
                     </figure>
                 </div>
             </section>
@@ -59,7 +58,7 @@ function Sobre() {
                             width="735"
                             height="905"
                         />
-                        <figcaption>Bruna, no estúdio.</figcaption>
+                        
                     </figure>
                     <div className="about-text">
                         <h2 className="who-title">sobre a bruna</h2>
