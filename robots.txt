@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizdev10.github.io/tattooProject/sitemap.xml
