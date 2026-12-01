@@ -14,11 +14,11 @@ function NavBar() {
 
     useEffect(() => {
         if (typeof IntersectionObserver === "undefined") return;
-        const secoes = links.map((l) => document.getElementById(l.id)).filter(Boolean);
+        const secoes = document.querySelectorAll("section[id]");
         const observer = new IntersectionObserver(
             (entradas) => {
                 entradas.forEach((e) => {
-                    if (e.isIntersecting) setAtivo(e.target.id);
+                    if (e.isIntersecting) setAtivo(e.target.id === "sobre-bruna" ? "sobre" : e.target.id);
                 });
             },
             { rootMargin: "-40% 0px -55% 0px" }

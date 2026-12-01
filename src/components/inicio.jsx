@@ -16,7 +16,7 @@ function Inicio() {
                     </p>
                     <div className="cta">
                         <a
-                            className="btn lilac"
+                            className="btn"
                             href={linkWhats(ARTISTAS.Pedro.numero, "Olá Pedro! Quero fazer uma tatuagem")}
                             target="_blank"
                             rel="noopener noreferrer"

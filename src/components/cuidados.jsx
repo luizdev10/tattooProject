@@ -11,16 +11,16 @@ function Cuidados() {
 
     return (
         <section ref={refSecao} className="on-graf care" id="cuidados">
-            <div className={`wrap rv ${oculto ? "pre" : ""}`}>
+            <div className={`wrap care-wrap rv ${oculto ? "pre" : ""}`}>
                 <h2>cuidados e segurança</h2>
-                <div className="care-grid">
+                <ul className="care-list">
                     {itens.map(({ id, titulo, texto }) => (
-                        <div key={id}>
+                        <li key={id}>
                             <h3>{titulo}</h3>
                             <p>{texto}</p>
-                        </div>
+                        </li>
                     ))}
-                </div>
+                </ul>
             </div>
         </section>
     );
